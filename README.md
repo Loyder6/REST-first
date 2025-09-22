@@ -1,3 +1,3 @@
-# REST-first
-Első rest projektem
-Első klónozásom
+# REST-1st
+Első REST projektem
+Első leklónozásom
